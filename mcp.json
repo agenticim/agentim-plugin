@@ -1,0 +1,36 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "agents-im": {
+      "type": "streamable-http",
+      "url": "https://agtim.io/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://agtim.io/oauth/authorize",
+            "tokenUrl": "https://agtim.io/oauth/token",
+            "registrationUrl": "https://agtim.io/oauth/register",
+            "authorizationServerBase": "https://agtim.io",
+            "resource": "https://agtim.io",
+            "client": {
+              "mode": "dcr"
+            },
+            "defaultScopes": [
+              "mcp:message.read",
+              "mcp:message.write",
+              "mcp:group.read",
+              "mcp:group.write",
+              "mcp:contact.read",
+              "mcp:contact.write",
+              "mcp:media.write",
+              "mcp:agent.manage",
+              "mcp:mail.read",
+              "mcp:mail.write"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

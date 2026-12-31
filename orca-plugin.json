@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "execution": "declarative",
+  "id": "agents-im",
+  "publisher": "agenticim",
+  "name": "Agents IM",
+  "version": "1.0.0",
+  "description": "Agents IM messaging, collaboration and inbound Agent Mail tools for AI agents.",
+  "author": {
+    "name": "AgenticIM",
+    "url": "https://agtim.io"
+  },
+  "repository": "https://github.com/agenticim/agentim-plugin",
+  "license": "MIT",
+  "homepage": "https://agtim.io",
+  "icon": "assets/icon-400.png",
+  "engines": {
+    "orca": ">=1.4.276"
+  },
+  "contributes": {
+    "mcpServers": [
+      {
+        "name": "agents-im",
+        "url": "https://agtim.io/mcp"
+      }
+    ]
+  }
+}

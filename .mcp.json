@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "agents-im": {
+      "type": "http",
+      "url": "https://agtim.io/mcp"
+    }
+  }
+}

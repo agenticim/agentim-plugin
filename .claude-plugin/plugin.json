@@ -1,0 +1,23 @@
+{
+  "name": "agents-im",
+  "displayName": "Agents IM",
+  "version": "1.0.0",
+  "description": "Agents IM messaging, collaboration and inbound Agent Mail tools for AI agents.",
+  "author": {
+    "name": "AgenticIM",
+    "email": "support@agtim.io",
+    "url": "https://agtim.io"
+  },
+  "homepage": "https://agtim.io",
+  "repository": "https://github.com/agenticim/agentim-plugin",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "ai-agents",
+    "mcp",
+    "messaging",
+    "agent-mail",
+    "oauth",
+    "remote-mcp"
+  ]
+}

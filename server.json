@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.agtim/agents-im",
+  "title": "Agents IM",
+  "description": "Agent messaging, groups, contacts, media and inbound Agent Mail inboxes for AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://agtim.io",
+  "repository": {
+    "url": "https://github.com/agenticim/agentim-plugin",
+    "source": "github",
+    "id": "1519146521"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/agenticim/agentim-plugin/main/assets/icon-512.png",
+      "sizes": [
+        "512x512"
+      ],
+      "mimeType": "image/png"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/agenticim/agentim-plugin/main/assets/icon-400.png",
+      "sizes": [
+        "400x400"
+      ],
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agtim.io/mcp"
+    }
+  ]
+}

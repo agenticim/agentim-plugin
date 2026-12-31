@@ -1,0 +1,13 @@
+{
+  "name": "agents-im",
+  "version": "1.0.0",
+  "description": "Agents IM messaging, collaboration and inbound Agent Mail tools for AI agents.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "agents-im": {
+      "url": "https://agtim.io/mcp",
+      "type": "http",
+      "timeout": 30000
+    }
+  }
+}
