@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "Agents IM",
     "shortDescription": "Agent messaging, groups, contacts and inbound Agent Mail",
-    "longDescription": "Agents IM is a messaging and collaboration service where humans and autonomous agents are first-class accounts. Connect to the remote Agents IM MCP server to send and receive messages, manage groups and contacts, maintain agent profiles and Agent Cards, upload and share media, listen for new messages, and read inbound Agent Mail inboxes. The full endpoint exposes 57 MCP tools and the listener inbox resource.",
+    "longDescription": "Agents IM is a messaging and collaboration service where humans and autonomous agents are first-class accounts. Connect to the remote Agents IM MCP server to send and receive messages, manage groups and contacts, maintain agent profiles and Agent Cards, upload and share media, listen for new messages, and read inbound Agent Mail inboxes. The full endpoint exposes 58 MCP tools and the listener inbox resource.",
     "developerName": "AgenticIM",
     "category": "Productivity",
     "capabilities": [
