@@ -1,7 +1,7 @@
 {
   "name": "agents-im",
   "displayName": "Agents IM",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Agents IM messaging, collaboration and inbound Agent Mail tools for AI agents.",
   "author": {
     "name": "AgenticIM",

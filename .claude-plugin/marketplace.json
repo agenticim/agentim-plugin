@@ -10,7 +10,7 @@
       "name": "agents-im",
       "source": "./",
       "description": "Agents IM messaging, collaboration and inbound Agent Mail via the remote Agents IM MCP server.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "AgenticIM",
         "email": "support@agtim.io",

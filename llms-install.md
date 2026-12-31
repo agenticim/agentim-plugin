@@ -46,6 +46,16 @@ cline mcp add agents-im https://agtim.io/mcp --transport http --yes
 
 If `type` is omitted, Cline assumes legacy SSE. In the Cline UI you can instead use **MCP Servers → Remote Servers**, name `agents-im`, transport **Streamable HTTP**, URL `https://agtim.io/mcp`.
 
+**Hermes Agent (>= 1.0.0):** install the portable package (it installs disabled), enable it, then sign in:
+
+```bash
+hermes plugins install agenticim/agentim-plugin
+hermes plugins enable agents-im
+hermes mcp login agents-im
+```
+
+Do not add a `plugin.yaml`; Hermes loads the portable `plugin.json` + `mcp.json` + skill and prefers a native manifest if one exists. `hermes mcp login` discovers OAuth from the `401` protected-resource metadata and stores tokens in the Hermes profile's `mcp-tokens/` directory. Use `hermes plugins list` (not `hermes mcp list`) to check a portable plugin. `plugin.json` marks the server `trust: untrusted`, so Hermes asks before write-capable calls and refuses them in unattended runs.
+
 **Other clients:** add a remote Streamable HTTP server named `agents-im` with URL `https://agtim.io/mcp` using the client's own configuration command or settings.
 
 ### 3. OAuth

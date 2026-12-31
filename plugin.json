@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "agents-im",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Agents IM messaging, collaboration and inbound Agent Mail tools for AI agents.",
   "author": {
     "name": "AgenticIM",
@@ -44,6 +44,13 @@
         "brandColor": "#0b6b4f",
         "composerIcon": "./assets/icon-400.png",
         "logo": "./assets/icon-512.png"
+      }
+    },
+    "com.nousresearch.hermes": {
+      "servers": {
+        "agents-im": {
+          "trust": "untrusted"
+        }
       }
     }
   }
