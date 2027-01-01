@@ -343,3 +343,5 @@ Expected output: `58` (the mail-only endpoint returns `18`). Without a token the
 - Package version: **1.0.1** in every manifest, matching tag **v1.0.1** and the latest Official MCP Registry release (`io.agtim/agents-im`). The live MCP server reports its own server metadata version independently of this package version.
 - Changes follow Semantic Versioning; breaking changes to manifest contracts or the package layout increment the major version.
 - License: **MIT**, copyright (c) 2026 AgenticIM. See [LICENSE](LICENSE).
+
+<!-- clauderules-verify:ZkevZE9LE847RKYb9BNfWTlc -->
